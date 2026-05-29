@@ -1,3 +1,4 @@
 #!/bin/bash
 echo "hello world"
-echo "im here typing"
+echo "hey there"
+echo "im typing here"
